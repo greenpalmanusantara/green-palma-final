@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+psycopg[binary]
+asyncpg
+slowapi
+pydantic
+prometheus-client
